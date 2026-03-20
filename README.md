@@ -2,6 +2,8 @@
 
 Windows desktop client for Copool, built with React + Tauri + Rust.
 
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%20v1.0.5-2ea44f?style=for-the-badge)](https://github.com/enderzcx/Copool-Windows/releases/latest)
+
 This repository is the standalone Windows version extracted from the broader Copool project:
 
 - upstream project: `https://github.com/AlickH/Copool`
